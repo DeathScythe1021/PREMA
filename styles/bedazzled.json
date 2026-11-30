@@ -1,0 +1,213 @@
+{
+  "id": "bedazzled",
+  "name_zh": "水鑽閃閃",
+  "name_en": "Bedazzled",
+  "summary": "水鑽、寶石和亮片貼滿畫面：字是一顆顆水鑽拼的，圖案鑲滿閃亮的小石頭，滿滿的鑲嵌質感。",
+  "definition": "Bedazzled 把貼鑽、水晶、亮片這類手工飾品質感搬進平面設計，和 2000 年代初的 Y2K 懷舊、近年的 gem-maxxing 風潮有關。標題、徽標、圖案都像是用一顆顆水鑽拼出來，常見手機殼、指甲、帽子上的心形、蝴蝶、星星。轉成簡報時，背景偏深色讓寶石發亮，標題與重點圖形做成鑲鑽效果。和 Y2K 不同，Y2K 看的是鉻金屬與泡泡字，Bedazzled 看的是一顆顆小石頭排出來的輪廓。",
+  "keywords": [
+    "閃亮",
+    "誇張",
+    "可愛",
+    "鑲嵌"
+  ],
+  "categories": [
+    "Y2K",
+    "Contemporary",
+    "Tactile"
+  ],
+  "eras": [
+    "2000s",
+    "2020s"
+  ],
+  "best_for": [
+    "美妝、時尚與飾品品牌",
+    "活動與派對企劃",
+    "社群與粉絲經濟提案",
+    "節慶與慶祝主題"
+  ],
+  "not_for": [
+    "嚴肅的財報與法律文件",
+    "需要低調穩重形象的專業服務"
+  ],
+  "traits": [
+    "字母與圖案由一顆顆水鑽排成",
+    "每顆寶石都有高光與切面，小圓點一圈一圈排開",
+    "黑色或深色絨布底襯托閃光",
+    "心形、蝴蝶、星星與皇冠圖案",
+    "金屬鑲邊與珍珠點綴"
+  ],
+  "layout": [
+    "標題用鑲鑽字，一頁一處，字的邊緣由小圓點組成",
+    "重點圖形用水鑽排成輪廓，四周留深色空間",
+    "內文用乾淨的字體排在深色底上，不加閃光效果，保持可讀",
+    "數字與關鍵字用寶石形色塊托住"
+  ],
+  "motifs": [
+    "圓形與水滴形寶石",
+    "心形、蝴蝶、星星的鑲鑽輪廓",
+    "小十字閃光",
+    "珍珠串與金屬爪座",
+    "貼紙式的寶石組"
+  ],
+  "typography": {
+    "display": {
+      "family": "Pacifico",
+      "weights": "400",
+      "role": "鑲鑽標題用，一頁最多一處"
+    },
+    "body": {
+      "family": "Poppins",
+      "weights": "400、600",
+      "role": "內文與標籤"
+    },
+    "zh": {
+      "family": "Noto Sans TC",
+      "weights": "500、700",
+      "role": "中文標題用 700"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&family=Noto+Sans+TC:wght@500;700&display=swap",
+    "rules": [
+      "閃光效果只做在標題與重點圖形上，內文不加",
+      "標題字距拉開一點，讓每顆水鑽看得清楚",
+      "中文標題不要硬做鑲鑽，用粗黑體加亮色即可"
+    ]
+  },
+  "imagery": [
+    "特寫鑲滿水鑽的手機殼、指甲、帽子與包包",
+    "黑色絨布上的寶石排列",
+    "照片加入星芒式的高光，但不要整張泛白"
+  ],
+  "placeholder": "一塊深色絨布底的版位，四周鑲一圈水鑽，中間寫「照片｜4:3」，右上角一顆星芒",
+  "avoid": [
+    "霧面極簡與大片留白",
+    "低飽和的大地色系",
+    "把所有字都做閃光，內文也不放過",
+    "整頁鋪滿閃光粒子，看不出重點"
+  ],
+  "color_rules": {
+    "max_accents": 3,
+    "notes": "一個當寶石主色、一個當金屬與高光、一個只點綴。同一頁的寶石顏色不要超過兩種。"
+  },
+  "backgrounds": [
+    {
+      "id": "velvet",
+      "name": "黑絨",
+      "hex": "#14101A"
+    },
+    {
+      "id": "plum",
+      "name": "葡萄紫",
+      "hex": "#2A1840"
+    },
+    {
+      "id": "blush",
+      "name": "粉珍珠",
+      "hex": "#F8DDE6"
+    },
+    {
+      "id": "ice",
+      "name": "冰藍白",
+      "hex": "#E6F0F7"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "B1",
+      "name": "粉鑽",
+      "ink": "#FBEFF3",
+      "accents": [
+        "#FF5FA2",
+        "#F5D36B",
+        "#8FD3F4"
+      ],
+      "pairs_with": [
+        "velvet",
+        "plum"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "皇冠",
+      "ink": "#F8EEDC",
+      "accents": [
+        "#9B6BFF",
+        "#F2C94C",
+        "#4FD1C5"
+      ],
+      "pairs_with": [
+        "velvet",
+        "plum"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "糖霜",
+      "ink": "#3A1F33",
+      "accents": [
+        "#D63B7F",
+        "#B8892A",
+        "#3F86B8"
+      ],
+      "pairs_with": [
+        "blush",
+        "ice"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "冰晶",
+      "ink": "#1F2A44",
+      "accents": [
+        "#3D7EDB",
+        "#8E5BC9",
+        "#D49A1E"
+      ],
+      "pairs_with": [
+        "ice",
+        "blush"
+      ]
+    }
+  ],
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=129s"
+  },
+  "prompt_en": [
+    "Rhinestone and gemstone look applied to type, logos and shapes",
+    "Letters built from individual faceted stones with highlights",
+    "Hearts, butterflies, stars and crowns in crystal outlines",
+    "Dark velvet background to make the gems glow",
+    "Pearls and metal prong settings as accents",
+    "Y2K nostalgia, gem-maxxing, playful and glittery"
+  ],
+  "pinterest_queries": [
+    "bedazzled rhinestone design",
+    "rhinestone lettering alphabet"
+  ],
+  "pins": [
+    {
+      "id": "939985753495794259",
+      "note": "bedazzled kiss mark"
+    },
+    {
+      "id": "29062360087498939",
+      "note": "bedazzled love rhinestone design"
+    },
+    {
+      "id": "680113981222084973",
+      "note": "outline rhinestone alphabet font"
+    },
+    {
+      "id": "295830269273047255",
+      "note": "DIY rhinestone letter pattern"
+    },
+    {
+      "id": "299911656424411026",
+      "note": "sparkling rhinestone initial craft"
+    },
+    {
+      "id": "1058557087439067617",
+      "note": "cute bedazzled patterns"
+    }
+  ]
+}
