@@ -1,0 +1,205 @@
+{
+  "id": "collage",
+  "name_zh": "剪貼拼貼",
+  "name_en": "Collage",
+  "summary": "用剪下來的照片、報紙與紙片疊在一起：邊緣是剪刀剪的或手撕的，尺度和年代錯亂地並排。",
+  "definition": "拼貼從 1912 年前後立體派的 papiers collés 開始，1919 年 Hannah Höch 等達達藝術家把雜誌照片剪貼成 photomontage，之後在超現實與普普藝術、獨立出版和海報裡一直沒消失。畫面上有剪下的人像、舊報紙、撕邊的紙、膠帶和不同尺度的物件互相疊壓。轉成簡報時，每頁像一張剪貼板：標題是剪貼字母，圖片是剪出輪廓的人物或物件，疊出前後層次。和 Trinket 的散落小物不同，Collage 靠剪下來的紙片互相覆蓋，而且常用照片。",
+  "keywords": [
+    "剪貼",
+    "錯置",
+    "層疊",
+    "雜誌感"
+  ],
+  "categories": [
+    "Collage",
+    "Editorial",
+    "Graphic"
+  ],
+  "eras": [
+    "1920s",
+    "1960s",
+    "2020s"
+  ],
+  "best_for": [
+    "獨立刊物與展覽海報",
+    "文化與藝術類提案",
+    "音樂與活動宣傳",
+    "需要有態度的觀點分享"
+  ],
+  "not_for": [
+    "需要整齊比對的數據報表",
+    "嚴謹的法規與合規文件"
+  ],
+  "traits": [
+    "照片被剪出輪廓，邊緣有白邊或剪刀的直線",
+    "撕紙的毛邊與舊報紙紋理",
+    "物件的尺度錯亂，例如人比房子還大",
+    "膠帶、紙角與圖釘固定的感覺",
+    "黑白照片配單一飽和色塊"
+  ],
+  "layout": [
+    "標題用大小與字體不同的剪貼字母拼成，每個字母略微旋轉",
+    "圖片疊在色塊或報紙上，邊緣互相壓過一點",
+    "內文放在乾淨的白紙條上，不壓在照片上",
+    "每頁最多三層紙，層次太多就拆頁"
+  ],
+  "motifs": [
+    "剪出輪廓的人像與手",
+    "撕邊紙片與報紙",
+    "膠帶條",
+    "圓點與半色調網點",
+    "剪貼字母（贖金信式）"
+  ],
+  "typography": {
+    "display": {
+      "family": "Special Elite",
+      "weights": "400",
+      "role": "剪貼感標題，可以每個字換字級"
+    },
+    "body": {
+      "family": "Libre Baskerville",
+      "weights": "400、700",
+      "role": "內文與說明"
+    },
+    "zh": {
+      "family": "Noto Sans TC",
+      "weights": "500、900",
+      "role": "中文標題用 900"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Special+Elite&family=Libre+Baskerville:wght@400;700&family=Noto+Sans+TC:wght@500;900&display=swap",
+    "rules": [
+      "標題字母可以大小不一，但同一頁不超過三種字體樣式",
+      "內文放在白紙條上，字體保持整齊",
+      "中文標題用粗黑體加色塊底，不用不同字體硬湊"
+    ]
+  },
+  "imagery": [
+    "黑白老照片、雜誌與報紙剪下來的人像與物件",
+    "剪出輪廓並留一圈白邊",
+    "可以加輕微的紙張陰影，不要用軟陰影"
+  ],
+  "placeholder": "一塊撕邊的紙片，上面貼膠帶，寫「照片｜剪出輪廓」，旁邊疊一塊報紙",
+  "avoid": [
+    "完美對齊的格線卡片",
+    "漸層與玻璃感",
+    "把照片做成整齊的圓角矩形",
+    "用濾鏡假裝紙的質感，卻沒有剪出的邊緣"
+  ],
+  "color_rules": {
+    "max_accents": 2,
+    "notes": "兩個重點色：一個當大色塊，一個只用在膠帶、圈起來的記號。其餘靠黑白照片和紙色。"
+  },
+  "backgrounds": [
+    {
+      "id": "paper",
+      "name": "紙白",
+      "hex": "#F1EADB"
+    },
+    {
+      "id": "news",
+      "name": "報紙灰",
+      "hex": "#D9D3C3"
+    },
+    {
+      "id": "kraft",
+      "name": "牛皮紙",
+      "hex": "#C9A67A"
+    },
+    {
+      "id": "black",
+      "name": "墨黑",
+      "hex": "#1B1A1A"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "C1",
+      "name": "報紙紅",
+      "ink": "#1B1A1A",
+      "accents": [
+        "#D2362B",
+        "#2B5D8F"
+      ],
+      "pairs_with": [
+        "paper",
+        "news"
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "達達",
+      "ink": "#1B1A1A",
+      "accents": [
+        "#17594B",
+        "#E3A32B"
+      ],
+      "pairs_with": [
+        "paper",
+        "kraft"
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "夜間剪貼",
+      "ink": "#F1EADB",
+      "accents": [
+        "#F2B33D",
+        "#E5564A"
+      ],
+      "pairs_with": [
+        "black"
+      ]
+    },
+    {
+      "id": "C4",
+      "name": "牛皮紙",
+      "ink": "#2A211A",
+      "accents": [
+        "#A3281D",
+        "#1E4D6E"
+      ],
+      "pairs_with": [
+        "kraft",
+        "news"
+      ]
+    }
+  ],
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=208s"
+  },
+  "prompt_en": [
+    "Paper collage with cut-out photographs and torn newspaper",
+    "Scissor-cut and hand-torn edges with white borders",
+    "Mismatched scale of figures and objects",
+    "Tape strips, halftone dots, ransom-note lettering",
+    "Black-and-white photos with one saturated color block",
+    "Dada photomontage heritage, zine and poster feel"
+  ],
+  "pinterest_queries": [
+    "paper collage poster design",
+    "dada photomontage Hannah Hoch"
+  ],
+  "pins": [
+    {
+      "id": "493496071673771479",
+      "note": "Hannah Höch, Cut with the Kitchen Knife (1919)"
+    },
+    {
+      "id": "383931936953960740",
+      "note": "Hannah Höch, For a Red Mouth, photomontage"
+    },
+    {
+      "id": "819092250972131987",
+      "note": "vintage collage illustration"
+    },
+    {
+      "id": "922886148623571973",
+      "note": "vintage newspaper with torn paper cutout"
+    },
+    {
+      "id": "1126040713060763084",
+      "note": "grunge vintage collage poster texture"
+    }
+  ]
+}

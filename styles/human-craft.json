@@ -1,0 +1,212 @@
+{
+  "id": "human-craft",
+  "name_zh": "手作痕跡",
+  "name_en": "Human Craft",
+  "summary": "刻意留著人手的痕跡：歪一點的手繪線條、不均勻的筆畫、粗糙的色塊和手寫字，一看就知道不是機器算出來的。",
+  "definition": "Human Craft 是對 AI 過度平滑畫面的反動，2020 年代中期開始在插畫與品牌設計裡變多。畫面保留素人式（naive）的插畫、不規則的幾何形、粗細不一的線和手寫標題，色塊邊緣不完全貼齊輪廓。轉成簡報時，每一頁都有幾處看得出是手畫的東西，字不必排得很整齊。它和 Wabi Sabi 不同：Wabi Sabi 追求靜、留白與殘缺的物件，Human Craft 要的是熱鬧、有色彩、有人在動手畫的感覺。",
+  "keywords": [
+    "手繪",
+    "不完美",
+    "溫暖",
+    "素人感"
+  ],
+  "categories": [
+    "Illustrative",
+    "Contemporary",
+    "Folk"
+  ],
+  "eras": [
+    "2020s"
+  ],
+  "best_for": [
+    "品牌故事與理念分享",
+    "手作、餐飲、教育與社區專案",
+    "創意工作坊提案",
+    "作品集與自我介紹"
+  ],
+  "not_for": [
+    "需要精準數據的財務報告",
+    "強調科技或工程精密度的產品簡報"
+  ],
+  "traits": [
+    "線條粗細不一、轉角略歪",
+    "色塊邊緣和輪廓線沒有完全對齊",
+    "手寫標題，字距和基線有起伏",
+    "素人式插畫：簡化的花、手、太陽、房子",
+    "畫面上看得到鉛筆痕、筆觸或蠟筆顆粒"
+  ],
+  "layout": [
+    "標題用手寫字，可以略微傾斜，不必對齊格線",
+    "每頁至少一處手繪插畫或手繪框線，不用幾何圖示",
+    "內文維持整齊的單欄，手繪只放在標題與裝飾，讀起來才不吃力",
+    "色塊用不規則的圓角形，不用正圓與正方"
+  ],
+  "motifs": [
+    "歪歪的手繪圓圈與底線",
+    "簡化的花、葉、太陽",
+    "手繪箭頭與星星",
+    "不規則色塊",
+    "手寫圈起來的重點"
+  ],
+  "typography": {
+    "display": {
+      "family": "Gaegu",
+      "weights": "400、700",
+      "role": "手寫標題，一頁最多兩處"
+    },
+    "body": {
+      "family": "Nunito",
+      "weights": "400、700",
+      "role": "內文，字級要夠大"
+    },
+    "zh": {
+      "family": "Noto Sans TC",
+      "weights": "400、700",
+      "role": "中文標題用 700，內文用 400"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nunito:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap",
+    "rules": [
+      "手寫字只用在標題與短標籤，段落一律用內文字體",
+      "不要把手寫字全部排成整齊的置中",
+      "中文用圓潤的黑體，不用書法字硬模仿手寫"
+    ]
+  },
+  "imagery": [
+    "插畫、手繪圖案、紙上的鉛筆稿與蠟筆稿",
+    "照片偏自然光，可以加上手繪的圈起來或箭頭",
+    "掃描的紙張質感可以當底"
+  ],
+  "placeholder": "一塊邊緣不規則的色塊，裡面手寫「照片｜4:3」，四周有一圈歪歪的手繪線",
+  "avoid": [
+    "完美對稱的格線版面",
+    "向量圖示組與通用圖示",
+    "光滑的漸層與玻璃感",
+    "電腦字體硬加抖動濾鏡假裝手寫"
+  ],
+  "color_rules": {
+    "max_accents": 3,
+    "notes": "三個重點色：一個當大色塊、一個當手繪線與記號、一個只點綴。色塊不要超過每頁三塊。"
+  },
+  "backgrounds": [
+    {
+      "id": "paper",
+      "name": "紙張白",
+      "hex": "#FAF4E8"
+    },
+    {
+      "id": "butter",
+      "name": "奶油黃",
+      "hex": "#F6E3A8"
+    },
+    {
+      "id": "sky",
+      "name": "淡天藍",
+      "hex": "#CFE3EC"
+    },
+    {
+      "id": "ink-night",
+      "name": "深墨藍",
+      "hex": "#22304A"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "H1",
+      "name": "蠟筆盒",
+      "ink": "#2A2A33",
+      "accents": [
+        "#D94F3D",
+        "#2F6FA3",
+        "#E8A92B"
+      ],
+      "pairs_with": [
+        "paper",
+        "butter",
+        "sky"
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "菜園",
+      "ink": "#2B2A24",
+      "accents": [
+        "#3E8A4F",
+        "#C8472A",
+        "#F2B63E"
+      ],
+      "pairs_with": [
+        "paper",
+        "butter"
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "夜晚塗鴉",
+      "ink": "#FAF4E8",
+      "accents": [
+        "#F2A33C",
+        "#8FD0C6",
+        "#EE7B8F"
+      ],
+      "pairs_with": [
+        "ink-night"
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "粉彩教室",
+      "ink": "#2E2A3A",
+      "accents": [
+        "#C9506E",
+        "#2F6A9C",
+        "#EBB04A"
+      ],
+      "pairs_with": [
+        "paper",
+        "sky"
+      ]
+    }
+  ],
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=47s"
+  },
+  "prompt_en": [
+    "Hand-drawn, naive illustration with uneven line weights",
+    "Imperfect geometric shapes, color fills slightly off the outlines",
+    "Hand-lettered headline with wobbly baseline",
+    "Visible pencil, crayon and brush marks",
+    "Warm paper background, crayon-box colors",
+    "Reaction against AI polish; made-by-a-person feeling"
+  ],
+  "pinterest_queries": [
+    "naive illustration poster hand drawn",
+    "hand drawn lettering poster imperfect"
+  ],
+  "pins": [
+    {
+      "id": "387239267983429019",
+      "note": "poster design with custom naive illustration"
+    },
+    {
+      "id": "758082549820874227",
+      "note": "naive poster design, 2026 graphic design trends"
+    },
+    {
+      "id": "288511919903011926",
+      "note": "\"perfect imperfect\" font typography poster"
+    },
+    {
+      "id": "665758757427883251",
+      "note": "hand drawn lettering poster designs collection"
+    },
+    {
+      "id": "595460382016624024",
+      "note": "graphic poster with naive illustration"
+    },
+    {
+      "id": "137008013650105895",
+      "note": "imperfect poster design"
+    }
+  ]
+}
