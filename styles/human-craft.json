@@ -1,0 +1,211 @@
+{
+  "id": "human-craft",
+  "name_zh": "手作人味",
+  "name_en": "Human Craft",
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=47s"
+  },
+  "summary": "刻意留下手的痕跡：手繪字、不完美的線條與紙張紋理，讓畫面看起來是人做的，不是機器排出來的。",
+  "definition": "Human Craft 是對過度光滑的數位與 AI 圖像的反動。設計師把手寫字、手繪插圖、掃描的紙張與墨跡直接放進版面，保留抖動的線條、偏掉的對位和不均勻的筆壓。和 wabi-sabi 的靜默不同，它是有表情、有溫度的，也不像 trinket 那樣堆滿小物件。轉成簡報時，標題用手寫或手刻字，插圖像草稿，版面留白但允許些微歪斜。",
+  "keywords": [
+    "手感",
+    "溫暖",
+    "不完美",
+    "真實"
+  ],
+  "categories": [
+    "Contemporary",
+    "Illustrative",
+    "Tactile"
+  ],
+  "eras": [
+    "2020s"
+  ],
+  "best_for": [
+    "個人品牌與工作室介紹",
+    "手作、餐飲、教育類提案",
+    "創作者作品集",
+    "希望看起來有人味的內部分享"
+  ],
+  "not_for": [
+    "精密數據儀表板",
+    "需要冷靜權威感的財報",
+    "高度標準化的制式報告"
+  ],
+  "traits": [
+    "手寫或手刻的標題字，字距不均",
+    "線條有抖動和粗細變化",
+    "紙張紋理與輕微墨點",
+    "插圖像草稿，保留鉛筆線與修改痕跡",
+    "元素略微歪斜，不完全對齊",
+    "色彩柔和偏暖，像印在再生紙上"
+  ],
+  "layout": [
+    "標題放大並手寫，旁邊配一兩個手繪記號",
+    "圖文可以微幅旋轉 1–3 度，不要整齊對位",
+    "用手繪的圈、底線、箭頭取代方框與分隔線",
+    "留白要大，讓手繪元素有呼吸空間"
+  ],
+  "motifs": [
+    "手繪圈圈與底線",
+    "塗鴉箭頭",
+    "膠帶與紙角",
+    "鉛筆草稿線",
+    "墨點與指紋感"
+  ],
+  "typography": {
+    "display": {
+      "family": "Caveat Brush",
+      "weights": "400",
+      "role": "手寫主標，一頁一處"
+    },
+    "body": {
+      "family": "Karla",
+      "weights": "400、700",
+      "role": "內文與說明，保持好讀"
+    },
+    "zh": {
+      "family": "Noto Sans TC",
+      "weights": "400、700",
+      "role": "中文內文用 400，標題用 700"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Karla:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap",
+    "rules": [
+      "手寫字只用在標題和重點，內文一律用易讀的無襯線字",
+      "不要用手寫字體排整段文字",
+      "中文標題不要硬套手寫字，改用手繪圈與底線強調"
+    ]
+  },
+  "imagery": [
+    "掃描的手繪插圖、拼貼小物、手作成品的近拍",
+    "自然光、微暖、不過度修圖",
+    "照片邊緣可以保留撕紙或膠帶"
+  ],
+  "placeholder": "歪 2 度的紙片，邊角貼著膠帶，中間用手寫字寫「照片｜4:3」",
+  "avoid": [
+    "完美對稱的格線與金屬光澤",
+    "3D 渲染、玻璃擬態與霓虹漸層",
+    "過度乾淨的向量圖示",
+    "整頁堆滿雜物（那是 trinket）",
+    "刻意做舊的髒污濾鏡"
+  ],
+  "color_rules": {
+    "max_accents": 2,
+    "notes": "一個重點色畫手繪記號，另一個只用在一處小面積強調。"
+  },
+  "backgrounds": [
+    {
+      "id": "paper",
+      "name": "再生紙白",
+      "hex": "#F6F1E7"
+    },
+    {
+      "id": "kraft",
+      "name": "牛皮紙",
+      "hex": "#E4D3B8"
+    },
+    {
+      "id": "sage",
+      "name": "鼠尾草",
+      "hex": "#DCE3D2"
+    },
+    {
+      "id": "ink",
+      "name": "墨藍夜",
+      "hex": "#1F2430"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "H1",
+      "name": "鉛筆與朱砂",
+      "ink": "#2B2622",
+      "accents": [
+        "#C8452F",
+        "#2F6F6A"
+      ],
+      "pairs_with": [
+        "paper",
+        "kraft",
+        "sage"
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "蠟筆盒",
+      "ink": "#2A2A2A",
+      "accents": [
+        "#D9822B",
+        "#3C5FA8"
+      ],
+      "pairs_with": [
+        "paper",
+        "sage"
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "牛皮工作室",
+      "ink": "#33261C",
+      "accents": [
+        "#A63D2A",
+        "#4B6B3A"
+      ],
+      "pairs_with": [
+        "kraft",
+        "paper"
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "夜間草稿",
+      "ink": "#F2EBDD",
+      "accents": [
+        "#F0A04B",
+        "#8FC5B8"
+      ],
+      "pairs_with": [
+        "ink"
+      ]
+    }
+  ],
+  "prompt_en": [
+    "Hand-made design with visible human touch: wobbly lines, hand-lettered titles",
+    "Scanned pencil, ink and paper textures left unpolished",
+    "Slightly rotated elements, taped paper corners, doodled underlines",
+    "Warm recycled-paper palette with one or two accent colors",
+    "Generous whitespace, imperfect alignment",
+    "Warm, honest, anti-AI-gloss mood"
+  ],
+  "pinterest_queries": [
+    "handmade imperfect design",
+    "hand lettering brand analog texture"
+  ],
+  "pins": [
+    {
+      "id": "461689399314107107",
+      "note": "handmade imperfect design"
+    },
+    {
+      "id": "137782069838540034",
+      "note": "embracing imperfections of handmade items"
+    },
+    {
+      "id": "246290673352114226",
+      "note": "handmade card patterns, beauty in imperfection"
+    },
+    {
+      "id": "163044449008213959",
+      "note": "Papyrcuts torn-paper poster art font"
+    },
+    {
+      "id": "196188127514176333",
+      "note": "Paloma hand painted font with brushstroke variation"
+    },
+    {
+      "id": "246994360808545026",
+      "note": "handmade typeface"
+    }
+  ]
+}

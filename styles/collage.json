@@ -1,0 +1,204 @@
+{
+  "id": "collage",
+  "name_zh": "剪貼拼貼",
+  "name_en": "Collage",
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=208s"
+  },
+  "summary": "把剪下來的照片、報紙字和色紙層層貼在一起，邊緣粗糙、比例失衡，像一張手工剪貼的海報。",
+  "definition": "拼貼從 1910 年代立體派與達達的剪貼開始，後來有 1960 年代的雜誌剪貼與 1990 年代的朋克小誌。現在的版本把復古照片去背、加上半色調網點與紙張顆粒，再疊上粗體字與手撕色塊。和 swiss-punk 的格線破壞不同，它的重點是不同來源的素材被貼在一起。轉成簡報時，主視覺做成一張拼貼，其他頁用同一組紙片當記號。",
+  "keywords": [
+    "剪貼",
+    "混搭",
+    "復古雜誌",
+    "有態度"
+  ],
+  "categories": [
+    "Collage",
+    "Editorial",
+    "Graphic"
+  ],
+  "eras": [
+    "1920s",
+    "2020s"
+  ],
+  "best_for": [
+    "文化與藝術活動企劃",
+    "雜誌感的品牌提案",
+    "音樂與展覽宣傳",
+    "創意工作室作品集"
+  ],
+  "not_for": [
+    "資料密集的分析報告",
+    "需要精準比例的工程圖面",
+    "保守的政府或金融簡報"
+  ],
+  "traits": [
+    "去背的復古照片與人像",
+    "半色調網點與紙張顆粒",
+    "撕紙邊與剪刀直邊並存",
+    "報紙與雜誌字剪下來的標題",
+    "元素比例刻意失衡",
+    "色紙塊與陰影讓層次浮出來"
+  ],
+  "layout": [
+    "主視覺由 3–5 個不同尺度的剪貼元素組成",
+    "標題可以由不同字體的字母拼成，但一頁一組",
+    "內文放在乾淨的紙片上，不要壓在雜亂圖上",
+    "每頁用同一種紙色與撕邊，維持一致"
+  ],
+  "motifs": [
+    "撕紙邊",
+    "膠帶",
+    "去背的人像與物件",
+    "半色調圓點",
+    "報紙字剪條",
+    "手繪圈與箭頭"
+  ],
+  "typography": {
+    "display": {
+      "family": "Abril Fatface",
+      "weights": "400",
+      "role": "粗襯線主標，搭配剪貼字條"
+    },
+    "body": {
+      "family": "Space Mono",
+      "weights": "400、700",
+      "role": "打字機感的說明與標註"
+    },
+    "zh": {
+      "family": "Noto Serif TC",
+      "weights": "700、900",
+      "role": "中文標題用 900，像報紙標題"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Space+Mono:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap",
+    "rules": [
+      "標題可混用兩種字體，但不超過兩種",
+      "說明文字放在乾淨紙片上，不要壓在圖上",
+      "中文標題用粗宋體，不要拆字亂貼"
+    ]
+  },
+  "imagery": [
+    "復古雜誌照片、舊廣告、植物與自然圖鑑去背",
+    "黑白或單色處理，加半色調",
+    "每個元素加輕微陰影，像真的貼在紙上"
+  ],
+  "placeholder": "撕邊紙片，邊角貼膠帶，中間寫「去背照片｜3:4」，旁邊一個半色調圓點",
+  "avoid": [
+    "乾淨對齊的商務版面",
+    "每個元素大小一樣",
+    "過度精細的 3D 陰影",
+    "只是把圖片隨手堆疊、沒有層次安排",
+    "現代 UI 卡片與圓角"
+  ],
+  "color_rules": {
+    "max_accents": 2,
+    "notes": "一個大色塊當底紙，一個小面積色紙點綴；其餘靠黑白照片。"
+  },
+  "backgrounds": [
+    {
+      "id": "news",
+      "name": "報紙米",
+      "hex": "#EDE5D3"
+    },
+    {
+      "id": "white",
+      "name": "影印白",
+      "hex": "#F7F5EF"
+    },
+    {
+      "id": "blue",
+      "name": "藍灰紙",
+      "hex": "#C9D3DA"
+    },
+    {
+      "id": "black",
+      "name": "黑底",
+      "hex": "#1A1A1A"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "C1",
+      "name": "雜誌剪貼",
+      "ink": "#1A1A1A",
+      "accents": [
+        "#D43D2A",
+        "#2A5BA8"
+      ],
+      "pairs_with": [
+        "news",
+        "white",
+        "blue"
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "芥末與墨",
+      "ink": "#222222",
+      "accents": [
+        "#E0A526",
+        "#C0392B"
+      ],
+      "pairs_with": [
+        "news",
+        "white"
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "小誌",
+      "ink": "#1B2A3A",
+      "accents": [
+        "#2F7F6F",
+        "#E36A3C"
+      ],
+      "pairs_with": [
+        "white"
+      ]
+    },
+    {
+      "id": "C4",
+      "name": "夜間海報",
+      "ink": "#F3EBDA",
+      "accents": [
+        "#F2C230",
+        "#E5533D"
+      ],
+      "pairs_with": [
+        "black"
+      ]
+    }
+  ],
+  "prompt_en": [
+    "Cut-and-paste collage poster layered from vintage photographs",
+    "Torn paper edges, tape, scissor-cut cutouts with soft drop shadows",
+    "Halftone dots and paper grain over black and white images",
+    "Newspaper and magazine letter clippings forming the headline",
+    "Mismatched scale and layered composition",
+    "Bold flat color paper shapes, punk-zine energy"
+  ],
+  "pinterest_queries": [
+    "retro collage poster design",
+    "modern collage graphic design typography"
+  ],
+  "pins": [
+    {
+      "id": "8936899250985941",
+      "note": "collage"
+    },
+    {
+      "id": "828943875181441824",
+      "note": "collage-style advertising poster"
+    },
+    {
+      "id": "385550418078596936",
+      "note": "typography poster design"
+    },
+    {
+      "id": "273875221079217864",
+      "note": "vintage collage cut-outs bundle, halftone and grain"
+    }
+  ]
+}
