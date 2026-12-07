@@ -1,0 +1,213 @@
+{
+  "id": "bedazzled",
+  "name_zh": "水鑽閃亮風",
+  "name_en": "Bedazzled",
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=129s"
+  },
+  "summary": "像把水鑽、珍珠和亮片一顆顆貼上去的畫面：圖形由小圓石組成，反光、浮凸，帶著 DIY 的俏皮。",
+  "definition": "Bedazzled 來自手工貼鑽的 DIY 文化：手機殼、鞋子、帆布畫上用小顆水鑽拼出愛心、蝴蝶、櫻桃與字母。數位版把圖形或文字拆成一顆顆高光圓石，加上漸層與浮凸陰影。和 Y2K 的銀色金屬感不同，重點是「一顆顆拼出來」的點陣質感。轉成簡報時，只拿它做標題和重點圖形，其餘版面保持乾淨。",
+  "keywords": [
+    "閃亮",
+    "俏皮",
+    "女孩感",
+    "DIY"
+  ],
+  "categories": [
+    "Contemporary",
+    "Y2K",
+    "Tactile"
+  ],
+  "eras": [
+    "2000s",
+    "2020s"
+  ],
+  "best_for": [
+    "美妝與時尚品牌提案",
+    "派對與活動企劃",
+    "年輕客群的社群企劃",
+    "節慶促銷"
+  ],
+  "not_for": [
+    "嚴肅的財報與法務內容",
+    "醫療或政策報告",
+    "需要大量內文的技術文件"
+  ],
+  "traits": [
+    "圖形由大小不一的圓形水鑽拼成",
+    "每顆石頭有高光與浮凸陰影",
+    "珍珠與水鑽混搭",
+    "愛心、蝴蝶、櫻桃等甜美圖案",
+    "背景用絨布或紙感平面襯托亮面",
+    "漸層由石頭大小與密度營造"
+  ],
+  "layout": [
+    "一頁只放一個鑽石拼成的主圖形或標題",
+    "內文區保持乾淨平面，不要再加閃光",
+    "圖形可以當邊框，沿頁面邊緣排成一圈",
+    "數字或重點字用鑽字，其餘用一般字體"
+  ],
+  "motifs": [
+    "愛心",
+    "蝴蝶",
+    "櫻桃",
+    "星星與十字閃光",
+    "珍珠串",
+    "字母水鑽"
+  ],
+  "typography": {
+    "display": {
+      "family": "Chango",
+      "weights": "400",
+      "role": "圓胖主標，可做成鑽字效果，一頁一處"
+    },
+    "body": {
+      "family": "DM Sans",
+      "weights": "400、700",
+      "role": "內文與說明"
+    },
+    "zh": {
+      "family": "Noto Sans TC",
+      "weights": "400、900",
+      "role": "中文標題用 900"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Chango&family=DM+Sans:wght@400;700&family=Noto+Sans+TC:wght@400;900&display=swap",
+    "rules": [
+      "鑽字只用在標題與關鍵字",
+      "內文不要加光澤或陰影",
+      "鑽石大小至少看得清單顆，不要糊成一片"
+    ]
+  },
+  "imagery": [
+    "水鑽貼飾的近拍、手機殼、鞋子",
+    "背景用絨布、粉色紙或霧面質感",
+    "高光要集中，不要整張過曝"
+  ],
+  "placeholder": "圓角框，邊緣一圈小水鑽，中間寫「照片｜1:1」，右上角一顆十字閃光",
+  "avoid": [
+    "把所有東西都做成鑽石，畫面過吵",
+    "冷灰商務配色",
+    "粗糙的 Photoshop 星星濾鏡",
+    "金屬鉻質感（那是 Y2K）",
+    "大面積亮片當背景導致文字看不清"
+  ],
+  "color_rules": {
+    "max_accents": 2,
+    "notes": "一個甜色做主圖形，一個冷色做石頭的高光與陰影分層。"
+  },
+  "backgrounds": [
+    {
+      "id": "blush",
+      "name": "淡粉",
+      "hex": "#FBE3EA"
+    },
+    {
+      "id": "velvet",
+      "name": "酒紅絨布",
+      "hex": "#4A1A2C"
+    },
+    {
+      "id": "cream",
+      "name": "奶霜",
+      "hex": "#FAF1E6"
+    },
+    {
+      "id": "lilac",
+      "name": "薰衣草",
+      "hex": "#E4DCF2"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "B1",
+      "name": "粉鑽",
+      "ink": "#3A1626",
+      "accents": [
+        "#D6336C",
+        "#7A5CC8"
+      ],
+      "pairs_with": [
+        "blush",
+        "cream",
+        "lilac"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "香檳",
+      "ink": "#2E1F1A",
+      "accents": [
+        "#C98A3A",
+        "#B03A5C"
+      ],
+      "pairs_with": [
+        "cream",
+        "blush"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "絨布寶石",
+      "ink": "#FBE9EE",
+      "accents": [
+        "#F26AA3",
+        "#7FD6D0"
+      ],
+      "pairs_with": [
+        "velvet"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "冰藍",
+      "ink": "#24203A",
+      "accents": [
+        "#4C6FD1",
+        "#C0408A"
+      ],
+      "pairs_with": [
+        "lilac",
+        "cream"
+      ]
+    }
+  ],
+  "prompt_en": [
+    "Rhinestone-bedazzled graphic: shapes assembled from small round gems",
+    "Glossy highlights, embossed shadows, pearls mixed with crystals",
+    "Hearts, butterflies, cherries, sparkle crosses",
+    "Soft pink, champagne and violet on velvet or paper background",
+    "Clean flat areas around one sparkling focal shape",
+    "Playful DIY craft, girly, shiny mood"
+  ],
+  "pinterest_queries": [
+    "bedazzled rhinestone design",
+    "rhinestone gem sticker graphic"
+  ],
+  "pins": [
+    {
+      "id": "29062360087498939",
+      "note": "bedazzled love rhinestone design"
+    },
+    {
+      "id": "939985753495794259",
+      "note": "bedazzled kiss mark"
+    },
+    {
+      "id": "186829084538671924",
+      "note": "DIY bedazzled ideas"
+    },
+    {
+      "id": "1118159413750853544",
+      "note": "bedazzled coquette cherry rhinestone canvas"
+    },
+    {
+      "id": "658651514296778351",
+      "note": "year 2000 bling body gem"
+    },
+    {
+      "id": "627267054354380180",
+      "note": "blue diamond rhinestone gem sticker design"
+    }
+  ]
+}
