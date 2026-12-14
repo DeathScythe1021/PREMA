@@ -1,0 +1,212 @@
+{
+  "id": "bedazzled",
+  "name_zh": "鑲鑽亮片",
+  "name_en": "Bedazzled",
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=129s"
+  },
+  "summary": "用水鑽、亮片、珍珠和閃光星星鋪出來的畫面，每個圖形都像一顆顆黏上去的寶石。",
+  "definition": "Bedazzled 源自 2000 年代初的水鑽 T 恤、手機殼和 DIY 鑲鑽工藝，近年又被社群上的手作鑲鑽和珍珠美學帶回來。圖形與文字都由小圓鑽與亮片排成，邊緣有高光與投影，看起來有立體的顆粒感。它比 Y2K 更強調「黏上去的實體材質」，不是銀色液態金屬。轉成簡報時，標題與記號用鑽點排字，大面積保持素色。",
+  "keywords": [
+    "閃耀",
+    "甜美",
+    "誇張",
+    "手作"
+  ],
+  "categories": [
+    "Contemporary",
+    "Tactile",
+    "Y2K"
+  ],
+  "eras": [
+    "2000s",
+    "2020s"
+  ],
+  "best_for": [
+    "美妝與配件品牌",
+    "派對與活動邀請",
+    "社群行銷提案",
+    "女性向或 Z 世代品牌"
+  ],
+  "not_for": [
+    "嚴肅的財報",
+    "醫療或法律內容",
+    "需要大量文字的報告"
+  ],
+  "traits": [
+    "圖形由小圓鑽排成，邊緣有高光",
+    "珍珠與水鑽混搭",
+    "小星星與十字閃光點綴",
+    "心形、星形、蝴蝶結、唇印這類甜美記號",
+    "底色偏深或偏粉，讓亮點跳出來",
+    "鑽點有細微投影，像黏在布或紙上"
+  ],
+  "layout": [
+    "標題用鑽點排成，一頁只做一個主角",
+    "用單一大圖形（心、星、唇印）當視覺中心",
+    "大面積素色底，亮片只用在焦點",
+    "內文放在素色圓角卡片上，保持清楚可讀"
+  ],
+  "motifs": [
+    "圓形水鑽排列的輪廓",
+    "珍珠串",
+    "四芒閃光星",
+    "心形與蝴蝶結",
+    "亮片與寶石切面"
+  ],
+  "typography": {
+    "display": {
+      "family": "Bagel Fat One",
+      "weights": "400",
+      "role": "鑽點感的圓胖標題，一頁一處"
+    },
+    "body": {
+      "family": "Quicksand",
+      "weights": "500、700",
+      "role": "內文與副標，圓潤清楚"
+    },
+    "zh": {
+      "family": "Noto Sans TC",
+      "weights": "500、900",
+      "role": "中文標題用 900"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Quicksand:wght@500;700&family=Noto+Sans+TC:wght@500;900&display=swap",
+    "rules": [
+      "鑽點效果只套在標題與記號，內文一律實色",
+      "標題字要胖，才排得出鑽點",
+      "副標大寫加字距，避免閃光擠在一起"
+    ]
+  },
+  "imagery": [
+    "水鑽與珍珠的特寫微距照",
+    "亮片、鑽點紋理與閃光疊在素色背景",
+    "產品照可加輕微星芒，不要滿版閃光"
+  ],
+  "placeholder": "圓角矩形，邊緣用一圈小圓點當鑽框，中間寫「產品照｜1:1」，右上角放一顆閃光星",
+  "avoid": [
+    "銀色液態金屬與鉻質感",
+    "冷色科技與網格",
+    "細線條極簡",
+    "整頁都鋪滿亮片",
+    "手繪抖動線條"
+  ],
+  "color_rules": {
+    "max_accents": 2,
+    "notes": "一個當鑽石與主圖形的色，另一個只用在珍珠或閃光點綴。"
+  },
+  "backgrounds": [
+    {
+      "id": "blush",
+      "name": "霧粉",
+      "hex": "#F7DCE4"
+    },
+    {
+      "id": "cream",
+      "name": "奶白",
+      "hex": "#FBF1E8"
+    },
+    {
+      "id": "plum",
+      "name": "深莓紫",
+      "hex": "#3A1E3E"
+    },
+    {
+      "id": "navy",
+      "name": "午夜藍",
+      "hex": "#1A2144"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "B1",
+      "name": "粉鑽",
+      "ink": "#3A1E3E",
+      "accents": [
+        "#C23B78",
+        "#6B4FA0"
+      ],
+      "pairs_with": [
+        "blush",
+        "cream"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "冰藍鑽",
+      "ink": "#1A2144",
+      "accents": [
+        "#2C6FB5",
+        "#B8467D"
+      ],
+      "pairs_with": [
+        "blush",
+        "cream"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "夜光",
+      "ink": "#FBF1E8",
+      "accents": [
+        "#F27AA8",
+        "#8FD3F4"
+      ],
+      "pairs_with": [
+        "plum",
+        "navy"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "香檳",
+      "ink": "#FBF1E8",
+      "accents": [
+        "#F2C46B",
+        "#E87BA6"
+      ],
+      "pairs_with": [
+        "plum",
+        "navy"
+      ]
+    }
+  ],
+  "prompt_en": [
+    "Rhinestone and sequin bedazzled graphic style",
+    "Shapes and lettering built from small round gems with highlights",
+    "Pearls, sparkle stars and four-point glints",
+    "Hearts, bows, stars and lip marks as hero motifs",
+    "Soft pink or deep plum background with glittering focal point",
+    "Tactile, sweet, glamorous, DIY craft feel"
+  ],
+  "pinterest_queries": [
+    "bedazzled rhinestone design",
+    "rhinestone sparkle star art"
+  ],
+  "pins": [
+    {
+      "id": "806355508292985001",
+      "note": "bedazzled love rhinestone design"
+    },
+    {
+      "id": "1077064067162302712",
+      "note": "rhinestones pattern"
+    },
+    {
+      "id": "183662491065000668",
+      "note": "bedazzled coquette cherry rhinestone card"
+    },
+    {
+      "id": "1095359940635164152",
+      "note": "sparkling star rhinestone art"
+    },
+    {
+      "id": "939985753495794259",
+      "note": "bedazzled kiss mark"
+    },
+    {
+      "id": "304133781110836895",
+      "note": "2000s glitter gem sticker designs"
+    }
+  ]
+}
