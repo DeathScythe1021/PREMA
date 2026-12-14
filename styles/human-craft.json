@@ -1,0 +1,212 @@
+{
+  "id": "human-craft",
+  "name_zh": "手作人味",
+  "name_en": "Human Craft",
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=47s"
+  },
+  "summary": "刻意留下手的痕跡：抖動的線條、不完美的比例、手寫字和紙張質感，讓畫面一看就知道是人做的。",
+  "definition": "Human Craft 是對全面自動化與 AI 生成畫面的反動。設計師把筆觸抖動、比例失準、手寫字和墨水暈開當成賣點，用來證明「這是人做的」。它跟 Wabi Sabi 的靜謐不同，這裡的畫面是活潑、有話要說的。轉成簡報時，插圖與標題都用手繪，格線只當底稿，不要求整齊。",
+  "keywords": [
+    "手作",
+    "溫度",
+    "不完美",
+    "親切"
+  ],
+  "categories": [
+    "Contemporary",
+    "Illustrative",
+    "Tactile"
+  ],
+  "eras": [
+    "2020s"
+  ],
+  "best_for": [
+    "品牌故事與團隊介紹",
+    "工作坊與教學分享",
+    "手作與餐飲品牌提案",
+    "強調人味的社會議題簡報"
+  ],
+  "not_for": [
+    "財務數據報告",
+    "需要嚴謹精準感的技術文件"
+  ],
+  "traits": [
+    "線條略微抖動，粗細不均",
+    "人物與物件比例刻意失準",
+    "手寫字當標題，字距與基線不整齊",
+    "紙張紋理與墨水、蠟筆的暈染",
+    "色塊稍微偏離線稿，像套印沒對準",
+    "畫面邊緣留有塗改、箭頭和手寫註記"
+  ],
+  "layout": [
+    "標題用手寫字，大小可以參差，不必置中對齊",
+    "插圖與文字互相壓疊，不用嚴格欄位",
+    "用手繪外框、箭頭與底線代替卡片和分隔線",
+    "每頁留一處手寫註記，像作者的旁白"
+  ],
+  "motifs": [
+    "手繪外框與箭頭",
+    "塗改痕跡與劃掉的字",
+    "歪斜的星星與愛心",
+    "蠟筆或麥克筆的粗線",
+    "手寫便條紙"
+  ],
+  "typography": {
+    "display": {
+      "family": "Gaegu",
+      "weights": "400、700",
+      "role": "手寫標題與旁白註記，一頁最多兩處"
+    },
+    "body": {
+      "family": "Nunito",
+      "weights": "400、700",
+      "role": "內文用圓潤無襯線，行距要鬆"
+    },
+    "zh": {
+      "family": "Noto Sans TC",
+      "weights": "400、700",
+      "role": "中文內文用 400，標題用 700"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nunito:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap",
+    "rules": [
+      "手寫字只放標題與註記，內文不要用",
+      "每個標題的字不要刻意排整齊，但行距要夠讓人讀",
+      "中文標題用粗體黑體，手寫感靠旁邊的英文註記帶出"
+    ]
+  },
+  "imagery": [
+    "手繪插圖、拼貼剪紙、手作物件的實拍",
+    "照片可加輕微顆粒與紙紋，不要過度修圖",
+    "線稿掃描後保留原本的毛邊"
+  ],
+  "placeholder": "手繪虛線框，略微歪斜，中間用手寫字寫「放照片｜4:3」，角落畫一個箭頭",
+  "avoid": [
+    "完美對稱的格線與卡片",
+    "AI 生成的光滑插畫",
+    "向量工整的圖示庫",
+    "去背商用素材照",
+    "金屬、玻璃、霓虹等光滑質感"
+  ],
+  "color_rules": {
+    "max_accents": 2,
+    "notes": "一個重點色當大色塊或套印，另一個只用在手寫註記與箭頭。"
+  },
+  "backgrounds": [
+    {
+      "id": "paper",
+      "name": "手工紙",
+      "hex": "#F3EBDD"
+    },
+    {
+      "id": "butter",
+      "name": "奶油黃",
+      "hex": "#F7E7B4"
+    },
+    {
+      "id": "sky",
+      "name": "淡天藍",
+      "hex": "#D9E7EE"
+    },
+    {
+      "id": "kraft",
+      "name": "牛皮紙",
+      "hex": "#D8BE98"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "H1",
+      "name": "麥克筆",
+      "ink": "#2A2623",
+      "accents": [
+        "#D9482B",
+        "#2F5D8A"
+      ],
+      "pairs_with": [
+        "paper",
+        "butter",
+        "sky"
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "蠟筆盒",
+      "ink": "#2A2623",
+      "accents": [
+        "#B8326A",
+        "#2E7D5B"
+      ],
+      "pairs_with": [
+        "paper",
+        "butter"
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "藍墨水",
+      "ink": "#1B2A4A",
+      "accents": [
+        "#C8452F",
+        "#1F6F78"
+      ],
+      "pairs_with": [
+        "paper",
+        "sky",
+        "butter"
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "牛皮與紅",
+      "ink": "#2B2118",
+      "accents": [
+        "#A83224",
+        "#2D4A6B"
+      ],
+      "pairs_with": [
+        "kraft",
+        "paper"
+      ]
+    }
+  ],
+  "prompt_en": [
+    "Hand-made design trend that deliberately shows the human touch",
+    "Wobbly hand-drawn lines with uneven stroke weight",
+    "Imperfect proportions and slightly misregistered color fills",
+    "Handwritten lettering and marker annotations, arrows and crossed-out words",
+    "Paper grain, crayon and ink texture on warm off-white",
+    "Warm, honest, playful, clearly not machine-made"
+  ],
+  "pinterest_queries": [
+    "imperfect poster design handmade",
+    "hand drawn design trend human illustration"
+  ],
+  "pins": [
+    {
+      "id": "467318898860055589",
+      "note": "perfectly imperfect poster"
+    },
+    {
+      "id": "83809243059226416",
+      "note": "perfect imperfect font poster"
+    },
+    {
+      "id": "47147127336974446",
+      "note": "illustration trend with disproportionate bodies"
+    },
+    {
+      "id": "195906652524760957",
+      "note": "hand-drawn icon design trend"
+    },
+    {
+      "id": "847028642409017720",
+      "note": "custom quirky human illustration trend"
+    },
+    {
+      "id": "246290673352114226",
+      "note": "crafty handmade card patterns"
+    }
+  ]
+}

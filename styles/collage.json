@@ -1,0 +1,212 @@
+{
+  "id": "collage",
+  "name_zh": "剪貼拼貼",
+  "name_en": "Collage",
+  "source": {
+    "title": "Kittl — The 2027 Design Style Trends You Need To Know",
+    "url": "https://www.youtube.com/watch?v=krH0Hdk2mEw&t=208s"
+  },
+  "summary": "把剪下來的照片、報紙、撕紙和色紙層層疊起來，邊緣粗糙，不同來源的影像並排碰撞。",
+  "definition": "拼貼從 1910 年代的立體派與達達主義開始，後來經過報紙剪貼、龐克小誌與現代數位拼貼不斷重來。特徵是不同材質與時代的影像被剪下、疊放，邊緣保留剪刀或撕紙痕跡，再加上膠帶與投影。它跟 Human Craft 不同：重點是素材碰撞，不是手繪筆觸。轉成簡報時，用剪下的照片與色紙塊疊出主視覺。",
+  "keywords": [
+    "碰撞",
+    "層次",
+    "實驗",
+    "雜誌感"
+  ],
+  "categories": [
+    "Collage",
+    "Graphic",
+    "Print"
+  ],
+  "eras": [
+    "1900s",
+    "1990s",
+    "2020s"
+  ],
+  "best_for": [
+    "藝文與展覽企劃",
+    "音樂與活動提案",
+    "品牌概念發想",
+    "跨領域的創意簡報"
+  ],
+  "not_for": [
+    "財務與數據報告",
+    "需要乾淨資訊階層的內容",
+    "法律或醫療文件"
+  ],
+  "traits": [
+    "剪下的照片去背後留白邊",
+    "撕紙的毛邊與剪刀的直切邊並存",
+    "報紙文字與網點紋理",
+    "膠帶、圖釘與紙張投影",
+    "色紙塊與照片大小反差很大",
+    "圖層重疊，不留整齊間距"
+  ],
+  "layout": [
+    "一頁一個主拼貼，用 3–5 個層次疊出來",
+    "標題貼在色紙條上，像剪下來的標籤",
+    "文字區塊用一張素色紙當底，保持可讀",
+    "允許圖層超出頁面邊緣"
+  ],
+  "motifs": [
+    "撕紙邊緣",
+    "膠帶",
+    "剪下的人像與物件",
+    "報紙文字與網點",
+    "圓形與色紙塊"
+  ],
+  "typography": {
+    "display": {
+      "family": "Abril Fatface",
+      "weights": "400",
+      "role": "標題像雜誌剪下的字，可以大小混用"
+    },
+    "body": {
+      "family": "Space Mono",
+      "weights": "400、700",
+      "role": "內文與標籤用等寬字，像打字機貼條"
+    },
+    "zh": {
+      "family": "Noto Serif TC",
+      "weights": "500、900",
+      "role": "中文標題用 900，內文用 500"
+    },
+    "google_fonts": "https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Space+Mono:wght@400;700&family=Noto+Serif+TC:wght@500;900&display=swap",
+    "rules": [
+      "標題可以拆成幾段貼在不同色紙上",
+      "每頁字體不超過三種",
+      "內文一定放在素色紙塊上，不要壓在影像上"
+    ]
+  },
+  "imagery": [
+    "黑白老照片與雜誌影像去背",
+    "報紙、地圖、紙張紋理當底層",
+    "影像可降飽和，再用一兩個色紙塊提亮"
+  ],
+  "placeholder": "一塊撕邊的白紙，貼著膠帶，中間寫「剪下的照片｜3:4」，旁邊疊一塊色紙",
+  "avoid": [
+    "乾淨對齊的卡片格線",
+    "平滑漸層與毛玻璃",
+    "單一完整全幅照片",
+    "工整的向量圖示",
+    "滿版素材疊到看不出主角"
+  ],
+  "color_rules": {
+    "max_accents": 2,
+    "notes": "一個當大色紙塊，另一個只用在標籤與小記號。其他顏色來自照片本身。"
+  },
+  "backgrounds": [
+    {
+      "id": "newsprint",
+      "name": "報紙灰",
+      "hex": "#E4DFD3"
+    },
+    {
+      "id": "cream",
+      "name": "米紙",
+      "hex": "#F2EAD8"
+    },
+    {
+      "id": "kraft",
+      "name": "牛皮紙",
+      "hex": "#CDB48F"
+    },
+    {
+      "id": "ink",
+      "name": "墨黑",
+      "hex": "#1E1D1B"
+    }
+  ],
+  "palettes": [
+    {
+      "id": "C1",
+      "name": "紅與黑",
+      "ink": "#1E1D1B",
+      "accents": [
+        "#C8321F",
+        "#2B4A7A"
+      ],
+      "pairs_with": [
+        "newsprint",
+        "cream"
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "黃與藍",
+      "ink": "#1B2430",
+      "accents": [
+        "#B5601A",
+        "#2E5E8C"
+      ],
+      "pairs_with": [
+        "newsprint",
+        "cream"
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "綠與粉",
+      "ink": "#1E1D1B",
+      "accents": [
+        "#2F6B4F",
+        "#C23B6E"
+      ],
+      "pairs_with": [
+        "cream",
+        "newsprint"
+      ]
+    },
+    {
+      "id": "C4",
+      "name": "夜貼",
+      "ink": "#F2EAD8",
+      "accents": [
+        "#F2A33A",
+        "#E5624D"
+      ],
+      "pairs_with": [
+        "ink"
+      ]
+    }
+  ],
+  "prompt_en": [
+    "Cut-and-paste paper collage graphic design",
+    "Layered cut-out photos with torn and scissor-cut edges",
+    "Newsprint, halftone dots and tape strips",
+    "Black and white vintage images with one or two bold color paper blocks",
+    "Overlapping layers with soft paper drop shadows",
+    "Experimental, editorial, zine-like energy"
+  ],
+  "pinterest_queries": [
+    "paper collage poster design",
+    "torn paper collage layered poster"
+  ],
+  "pins": [
+    {
+      "id": "632966922620318833",
+      "note": "newspaper poster collage"
+    },
+    {
+      "id": "505388389440983661",
+      "note": "abstract paper collage poster"
+    },
+    {
+      "id": "15410823712028399",
+      "note": "creative design collage for inspiration"
+    },
+    {
+      "id": "159807486769277855",
+      "note": "cut out collage collection illustration"
+    },
+    {
+      "id": "804877764681838391",
+      "note": "paper cut poster design"
+    },
+    {
+      "id": "256001560064020256",
+      "note": "wall of layered torn posters"
+    }
+  ]
+}
